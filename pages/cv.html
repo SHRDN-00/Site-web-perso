@@ -30,8 +30,9 @@
 
     <main class="main-content">
         <h1 class="cv">My CV</h1>
+        <div class="intro-line"></div>
 
-        <div class="line"></div>
+
 
         <a class="cv-button" href="../assets/doc/CV_Ewan_Tomkinson.pdf" download>
             Download my CV
@@ -40,17 +41,6 @@
         <img src="../assets/images/CV_Ewan_Tomkinson-1.png" alt="My CV" class="cv-image">
     </main>
 
-    <script>
-        function shareCV() {
-            const cvUrl = new URL("./CV_Ewan_Tomkinson.pdf", window.location.href).href;
-
-            if (navigator.share) {
-                navigator.share({ title: "My CV", url: cvUrl });
-            } else {
-                alert("Sharing isn't available in this browser.");
-            }
-        }
-    </script>
 </body>
 
 </html>
