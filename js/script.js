@@ -19,5 +19,5 @@ const introduction = document.getElementById("introduction");
 
 // Afficher le message
 if (introduction) {
-    introduction.innerText = "Hello, " + user + " ! ";
+    introduction.innerText = "Welcome, " + user + " ! ";
 }
