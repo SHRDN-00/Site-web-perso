@@ -1,18 +1,25 @@
-/* 1. TOP OF FILE: Global baseline rules */
+/* =========================================
+   1. GLOBAL BASELINE RULES
+   ========================================= */
 * {
-  box-sizing: border-box;
+    box-sizing: border-box;
 }
 
-html, body {
-  max-width: 100%;
-  overflow-x: hidden;
+html,
+body {
+    max-width: 100%;
+    overflow-x: hidden;
 }
+
 body {
     font-family: Arial, sans-serif;
     background-color: #191818;
     color: #c7bdbd;
 }
 
+/* =========================================
+   2. NAVIGATION & SIDEBAR
+   ========================================= */
 nav ul {
     list-style: none;
     padding: 0;
@@ -56,6 +63,9 @@ nav ul {
     margin-bottom: 40px;
 }
 
+/* =========================================
+   3. CONTACT BOX
+   ========================================= */
 .contact-box {
     position: fixed;
     bottom: 30px;
@@ -71,7 +81,6 @@ nav ul {
     margin-top: 0;
 }
 
-/* Contact buttons */
 .contact-box .contact-button {
     display: block;
     background-color: #383838;
@@ -90,12 +99,13 @@ nav ul {
     color: white;
 }
 
+/* =========================================
+   4. MAIN CONTENT & INTRO
+   ========================================= */
 .main-content {
     margin-left: 290px;
     padding: 30px;
 }
-
-/* Home page introduction */
 
 .intro {
     max-width: 850px;
@@ -136,11 +146,11 @@ nav ul {
     font-size: 16px;
     line-height: 1.9;
     margin-bottom: 18px;
-   
 }
 
-/* Wikipedia links */
-
+/* =========================================
+   5. LINKS & CV ELEMENTS
+   ========================================= */
 .wiki-link {
     color: white;
     text-decoration: none;
@@ -153,8 +163,6 @@ nav ul {
     color: #AAAAAA;
     text-decoration-color: white;
 }
-
-/* Link to other pages */
 
 .internal-link {
     color: white;
@@ -204,4 +212,113 @@ nav ul {
 
 .cv {
     margin-left: 15px;
+}
+
+/* =========================================
+   6. RESPONSIVE RULES (iPad, iPhone 16, Galaxy)
+   ========================================= */
+
+/* iPads & Tablets (up to 1024px) */
+@media (max-width: 1024px) {
+    .sidebar {
+        width: 230px;
+    }
+
+    .contact-box {
+        width: 190px;
+        left: 20px;
+    }
+
+    .main-content {
+        margin-left: 230px;
+        padding: 25px;
+    }
+}
+
+/* Large Phones & Portrait iPads (up to 768px) */
+@media (max-width: 768px) {
+    body {
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        padding: 15px 20px;
+    }
+
+    .sidebar h2 {
+        margin-bottom: 12px;
+        text-align: center;
+    }
+
+    nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        margin: 0;
+    }
+
+    .nav-link {
+        padding: 10px 14px;
+        margin: 0;
+        font-size: 15px;
+    }
+
+    .contact-box {
+        position: relative;
+        bottom: auto;
+        left: auto;
+        width: calc(100% - 40px);
+        margin: 10px auto 30px auto;
+        order: 3;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 20px;
+        order: 2;
+    }
+
+    .intro {
+        margin-top: 20px;
+        margin-left: 0;
+    }
+
+    .intro-subtitle,
+    .line,
+    .cv {
+        margin-left: 0;
+    }
+}
+
+/* Standard & Compact Phones (iPhone 16, Galaxy S-series: up to 480px) */
+@media (max-width: 480px) {
+    .intro h1 {
+        font-size: 28px;
+    }
+
+    .intro h2 {
+        font-size: 18px;
+    }
+
+    .intro-text {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .cv-button {
+        width: 100%;
+        text-align: center;
+        margin-left: 0;
+    }
+
+    .contact-box .contact-button {
+        padding: 12px;
+        font-size: 15px;
+    }
 }
