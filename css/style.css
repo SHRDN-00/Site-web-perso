@@ -213,62 +213,69 @@ nav ul {
 .cv {
     margin-left: 15px;
 }
-/* Simple Apple Style Cards */
-.apple-grid {
+.test-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     gap: 24px;
     margin-top: 30px;
 }
 
-.apple-card {
-    background: #ffffff;
+.test-card {
+    background: #020202;
     border-radius: 22px;
     padding: 20px;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
     text-align: center;
     transition: transform 0.2s;
 }
 
-.apple-card:hover {
+.test-card:hover {
     transform: translateY(-4px);
 }
 
-.apple-card img {
+.test-card embed {
     width: 100%;
-    height: 220px;
-    object-fit: cover;
-    object-position: top;
+    height: 240px;
+    border: none;
     border-radius: 14px;
     margin-bottom: 16px;
+    background: #141414;
 }
 
-.apple-card h3 {
-    color: #1d1d1f;
+.test-card h3 {
+    color: #ffffff;
     font-size: 20px;
     margin-bottom: 6px;
 }
 
-.apple-card p {
+.test-card p {
     color: #86868b;
     font-size: 14px;
     margin-bottom: 18px;
 }
 
-.apple-btn {
+.test-actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.test-btn {
     display: inline-block;
-    background: #0071e3;
+    background: #1f2730;
     color: #ffffff;
     text-decoration: none;
-    padding: 10px 22px;
+    padding: 10px 20px;
     border-radius: 999px;
     font-size: 14px;
     font-weight: 500;
 }
 
-.apple-btn:hover {
-    background: #0077ed;
+.test-btn:hover {
+    background: #2c3744;
 }
+
+
 
 
 /* =========================================
