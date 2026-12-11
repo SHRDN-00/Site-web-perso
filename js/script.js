@@ -1,15 +1,16 @@
-let user = localStorage.getItem("user");
+// sessionStorage : le nom est gardé jusqu'à la fermeture de l'onglet
+let user = sessionStorage.getItem("user");
 
-// Si aucun nom n'est enregistré, on le demande (une seule fois)
+// Si aucun nom n'est enregistré pour cette session, on le demande
 if (!user) {
-    user = prompt("Quel est ton nom ?");
+    const reponse = prompt("Quel est ton nom ?");
 
-    if (user && user.trim() !== "") {
-        // On sauvegarde le nom pour les prochaines visites
-        localStorage.setItem("user", user.trim());
-        user = user.trim();
+    if (reponse && reponse.trim() !== "") {
+        user = reponse.trim();
+        // Sauvegardé uniquement pour cette session
+        sessionStorage.setItem("user", user);
     } else {
-        // Nom par défaut, non sauvegardé : la question sera reposée la prochaine fois
+        // Nom par défaut, non sauvegardé : la question sera reposée au prochain chargement
         user = "User";
     }
 }
