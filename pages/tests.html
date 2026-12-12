@@ -5,74 +5,76 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ewan Tomkinson - My tests</title>
-    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/tests.css">
 </head>
 
 <body>
 
-    <div class="sidebar">
+    <div id="sidebar">
         <h2 id="introduction"></h2>
 
-        <nav>
+        <nav id="navigation">
             <ul>
-                <li><a class="nav-link" href="../index.html">Home</a></li>
-                <li><a class="nav-link" href="about.html">About me</a></li>
-                <li><a class="nav-link active" href="tests.html">My tests</a></li>
-                <li><a class="nav-link" href="cv.html">My CV</a></li>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About me</a></li>
+                <li><a href="tests.html" aria-current="page">My tests</a></li>
+                <li><a href="cv.html">My CV</a></li>
             </ul>
         </nav>
     </div>
 
-    <div class="contact-box">
+    <div id="contact-box">
         <p>Contact Me</p>
-        <a href="mailto:ewantomkinson@icloud.com" class="contact-button">✉ Email Me</a>
-        <a href="tel:+41799620767" class="contact-button">☎ Phone Me</a>
+        <a href="mailto:ewantomkinson@icloud.com">✉ Email Me</a>
+        <a href="tel:+41799620767">☎ Phone Me</a>
     </div>
 
-    <main class="main-content">
-        <div class="intro">
+    <main id="main-content">
+        <div id="intro">
             <h1>My Tests</h1>
             <h2>Here are my tests from ETML</h2>
-            <div class="intro-line"></div>
+            <div id="intro-line"></div>
         </div>
 
-        <div class="test-grid">
+        <div id="test-grid">
 
             <!-- Stage 1 -->
-            <div class="test-card">
-                <embed src="Ewan_Tomkinson_Stage1_Informatique.pdf#toolbar=0" type="application/pdf">
+            <article id="test-stage-1">
+                <embed src="../assets/doc/Ewan_Tomkinson_Stage1_Informatique.pdf" type="application/pdf" title="Stage 1 IT report">
                 <h3>Stage 1 — IT</h3>
-                <p>Computer Science internship report.</p>
-                <div class="test-actions">
-                    <a href="Ewan_Tomkinson_Stage1_Informatique.pdf" download class="test-btn">Download</a>
-                    <a href="Ewan_Tomkinson_Stage1_Informatique.pdf" target="_blank" class="test-btn">Open</a>
+                <p>IT internship report.</p>
+                <div id="stage-1-actions">
+                    <a href="../assets/doc/Ewan_Tomkinson_Stage1_Informatique.pdf" download>Download</a>
+                    <a href="../assets/doc/Ewan_Tomkinson_Stage1_Informatique.pdf" target="_blank" rel="noopener noreferrer">Open</a>
                 </div>
-            </div>
+            </article>
 
             <!-- Stage 2 -->
-            <div class="test-card">
-                <embed src="Ewan_Tomkinson_Stage2_Electronique.pdf#toolbar=0" type="application/pdf">
+            <article id="test-stage-2">
+                <embed src="../assets/doc/Ewan_Tomkinson_Stage2_Electronique.pdf" type="application/pdf" title="Stage 2 electronics report">
                 <h3>Stage 2 — Electronics</h3>
                 <p>Electronics internship report.</p>
-                <div class="test-actions">
-                    <a href="Ewan_Tomkinson_Stage2_Electronique.pdf" download class="test-btn">Download</a>
-                    <a href="Ewan_Tomkinson_Stage2_Electronique.pdf" target="_blank" class="test-btn">Open</a>
+                <div id="stage-2-actions">
+                    <a href="../assets/doc/Ewan_Tomkinson_Stage2_Electronique.pdf" download>Download</a>
+                    <a href="../assets/doc/Ewan_Tomkinson_Stage2_Electronique.pdf" target="_blank" rel="noopener noreferrer">Open</a>
                 </div>
-            </div>
+            </article>
 
             <!-- Stage 3 -->
-            <div class="test-card">
-                <embed src="Ewan_Tomkinson_Stage3_Informatique.pdf#toolbar=0" type="application/pdf">
+            <article id="test-stage-3">
+                <embed src="../assets/doc/Ewan_Tomkinson_Stage3_Informatique.pdf" type="application/pdf" title="Stage 3 IT report">
                 <h3>Stage 3 — IT</h3>
-                <p>Computer Science internship report.</p>
-                <div class="test-actions">
-                    <a href="Ewan_Tomkinson_Stage3_Informatique.pdf" download class="test-btn">Download</a>
-                    <a href="Ewan_Tomkinson_Stage3_Informatique.pdf" target="_blank" class="test-btn">Open</a>
+                <p>IT internship report.</p>
+                <div id="stage-3-actions">
+                    <a href="../assets/doc/Ewan_Tomkinson_Stage3_Informatique.pdf" download>Download</a>
+                    <a href="../assets/doc/Ewan_Tomkinson_Stage3_Informatique.pdf" target="_blank" rel="noopener noreferrer">Open</a>
                 </div>
-            </div>
+            </article>
 
         </div>
     </main>
 
+    <script src="../js/script.js"></script>
 </body>
 </html>
