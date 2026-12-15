@@ -21,3 +21,24 @@ const introduction = document.getElementById("introduction");
 if (introduction) {
     introduction.innerText = "Welcome, " + user + " ! ";
 }
+
+const themeToggle = document.getElementById("theme-toggle");
+if (localStorage.getItem("theme-default-set") !== "true") {
+    localStorage.setItem("theme", "dark");
+    localStorage.setItem("theme-default-set", "true");
+}
+document.body.dataset.theme = localStorage.getItem("theme") === "light" ? "light" : "dark";
+
+if (themeToggle) {
+    function updateThemeButton() {
+        const lightMode = document.body.dataset.theme === "light";
+        themeToggle.setAttribute("aria-pressed", lightMode);
+        themeToggle.setAttribute("aria-label", lightMode ? "Switch to dark mode" : "Switch to light mode");
+    }
+    updateThemeButton();
+    themeToggle.addEventListener("click", function () {
+        document.body.dataset.theme = document.body.dataset.theme === "light" ? "dark" : "light";
+        localStorage.setItem("theme", document.body.dataset.theme);
+        updateThemeButton();
+    });
+}
