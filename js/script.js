@@ -21,3 +21,13 @@ const introduction = document.getElementById("introduction");
 if (introduction) {
     introduction.innerText = "Welcome, " + user + " ! ";
 }
+
+const emailLink = document.getElementById("email-link");
+if (emailLink) {
+    emailLink.href = "mailto:" + emailLink.dataset.name + "@" + emailLink.dataset.domain;
+}
+
+const phoneLink = document.getElementById("phone-link");
+if (phoneLink) {
+    phoneLink.href = "tel:" + phoneLink.dataset.country + phoneLink.dataset.number;
+}
