@@ -130,8 +130,6 @@ nav ul {
 #main-content a[href^="http"] {
     color: white;
     text-decoration: none;
-    text-decoration-color: #777777;
-    text-underline-offset: 4px;
     transition: 0.3s ease;
 }
 
@@ -212,10 +210,6 @@ nav ul {
         margin: 20px 0 0;
     }
 
-    #cv-title,
-    #cv-line {
-        margin-left: 0;
-    }
 }
 
 @media (max-width: 480px) {
@@ -230,12 +224,6 @@ nav ul {
     #main-content p {
         font-size: 15px;
         line-height: 1.7;
-    }
-
-    #cv-download {
-        width: 100%;
-        margin-left: 0;
-        text-align: center;
     }
 
     #contact-box a {

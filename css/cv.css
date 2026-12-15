@@ -31,3 +31,18 @@
     height: auto;
     margin: 20px 0;
 }
+
+@media (max-width: 768px) {
+    #cv-title,
+    #cv-line {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    #cv-download {
+        width: 100%;
+        margin-left: 0;
+        text-align: center;
+    }
+}
